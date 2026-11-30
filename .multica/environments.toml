@@ -1,0 +1,6 @@
+[environments.portfolio]
+label = "Photography portfolio · 验收环境"
+start = 'cd photography-portfolio && pnpm install --frozen-lockfile && pnpm build && pnpm start --hostname 127.0.0.1 --port "$MULTICA_PORT"'
+url = "http://localhost:$MULTICA_PORT"
+ready = "http://localhost:$MULTICA_PORT"
+ttl = "24h"
