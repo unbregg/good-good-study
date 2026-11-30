@@ -73,4 +73,6 @@ Direct GitHub cloning timed out in this runtime. The successful invocation used 
 
 ## Publication
 
+For a local acceptance environment managed by Multica, run `multica env start portfolio` from the repository root. It installs the locked dependencies, builds the production site, and starts it on an allocated local port. The task sidebar shows the URL, status, and logs. The daemon keeps it running after the agent turn ends, for up to 24 hours. Use `multica env stop portfolio` or the sidebar's Stop action to stop it. The localhost URL is accessible on the machine running Multica.
+
 No deployment is configured or performed. For a future deployment, use `photography-portfolio` as the project root, `pnpm build` as the build command, and a Next.js-compatible Node hosting environment. Confirm copy, email, rates, rights, and all replacement photographs before publishing.
