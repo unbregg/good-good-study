@@ -1,8 +1,8 @@
 export const photographer = {
-  name: "Qixiong Zhang",
-  email: "unbregg@gmail.com",
+  name: "Alex Rivera",
+  email: "unbregg@hotmail.com",
   introduction:
-    "I’m Qixiong, a photographer drawn to people, open landscapes, and the small details that make a place feel like itself.",
+    "I’m Alex, a photographer drawn to people, open landscapes, and the small details that make a place feel like itself.",
   approach:
     "I work with natural light and an unhurried eye. Whether it’s a portrait or a place far from home, I look for the moment that feels honest — a gesture, a quiet corner, a change in the light.",
 }

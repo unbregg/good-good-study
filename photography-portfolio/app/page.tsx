@@ -17,7 +17,7 @@ export default function Home() {
           className="wordmark"
           aria-label={`${photographer.name}, home`}
         >
-          Qixiong Zhang<span>PHOTOGRAPHY</span>
+          Alex Rivera<span>PHOTOGRAPHY</span>
         </a>
         <nav aria-label="Main navigation">
           <a href="#work">Work</a>
@@ -126,7 +126,7 @@ export default function Home() {
               >
                 Let’s make something together <span aria-hidden="true">↗</span>
               </a>
-              <span className="signature">Qixiong</span>
+              <span className="signature">Alex</span>
             </div>
           </div>
         </section>
