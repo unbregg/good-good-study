@@ -1,4 +1,4 @@
-# Qixiong Zhang — Photography
+# Alex Rivera — Photography
 
 A restrained, responsive photography portfolio, built on the official shadcn Next.js template with preset `b5rR41Mtnc`. The existing study notes at the repository root are unchanged; this directory is the website root.
 
@@ -31,7 +31,7 @@ Instrument Serif headlines and DM Sans body text are bundled locally with their 
 - `app/portfolio.css`: responsive layouts, typography, image crops, and reduced-motion behavior.
 - `app/layout.tsx`: local fonts and search/share metadata.
 
-The email is prefilled from the owner’s supplied address. The biography and photographic specialties are draft copy. Package amounts and deliverables are **illustrative**, visibly labeled on the page, and must be confirmed before publication. Inquiries open the visitor’s email app; no messages are sent or stored by the website.
+The template uses the placeholder identity Alex Rivera and the contact address `unbregg@hotmail.com`. To personalize it, update the name, email, and introduction in `lib/content.ts`, the wordmark and signature in `app/page.tsx`, and the search/share identity in `app/layout.tsx`. The biography and photographic specialties are draft copy. Package amounts and deliverables are **illustrative**, visibly labeled on the page, and must be confirmed before publication. Inquiries open the visitor’s email app; no messages are sent or stored by the website.
 
 ## Replace every placeholder photograph
 

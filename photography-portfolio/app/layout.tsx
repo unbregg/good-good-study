@@ -43,11 +43,11 @@ const displayFont = localFont({
 })
 
 export const metadata: Metadata = {
-  title: "Qixiong Zhang — Photography",
+  title: "Alex Rivera — Photography",
   description:
-    "People, places, and the in-between. Explore selected photographs by Qixiong Zhang and get in touch about portraits and creative projects.",
+    "People, places, and the in-between. Explore selected photographs by Alex Rivera and get in touch about portraits and creative projects.",
   openGraph: {
-    title: "Qixiong Zhang — Photography",
+    title: "Alex Rivera — Photography",
     description: "Photographs for the things you want to remember.",
     type: "website",
     locale: "en_US",
